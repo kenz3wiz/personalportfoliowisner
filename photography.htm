@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Photography | Mackenzie Wisner</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+/* --- Global --- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background-color: #f9f9f8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f8;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #2e2e2e;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links li a {
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c3cde6;
+}
+
+
+/* --- Header + Portfolio Buttons --- */
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40vh;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8));
+}
+
+.intro h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.intro p {
+  font-weight: 300;
+  font-size: 1.2rem;
+  max-width: 650px;
+  margin: 0 auto 1.5rem;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #fff;
+  background-color: #c3cde6;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+
+.menu a:hover {
+  background-color: #f9f9f8;
+  transform: scale(1.05);
+}
+
+/* Portfolio Grid */
+.portfolio-grid {
+  display: grid;
+  justify-content: center;  /* center the boxes */
+  gap: 1.5rem;
+  padding: 2rem;
+}
+
+.project {
+  width: 700px;             /* long rectangle */
+  background-color: #f9f9f8;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: column;   /* image on top, text below */
+  align-items: center;
+}
+
+.project img {
+  width: 100%;              /* image fills box width */
+  height: 200px;            /* shorter height for rectangle look */
+  object-fit: cover;        /* crop image to fit rectangle */
+  display: block;
+}
+
+.project-info {
+  padding: 0.5rem 1rem;     /* compact padding */
+}
+
+.project-info h3 {
+  margin: 0.3rem 0;
+  font-size: 1rem;
+}
+
+.project-info p {
+  margin: 0;
+  font-weight: 300;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+
+/* --- Mobile Responsive --- */
+@media (max-width: 700px) {
+  .menu {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar with Dropdown -->
+<nav class="navbar">
+  <div class="nav-logo">Mackenzie Wisner</div>
+  <ul class="nav-links">
+    <li><a href="FinalHome2.htm">Home</a></li>
+    <li><a href="OSBar.htm">Portfolio</a>
+    <li><a href="contactme.htm">Contact</a></li>
+    <li><a href="resume.htm">Resume</a></li>
+    <li><a href="aboutme.htm">About Me</a></li>
+  </ul>
+</nav>
+
+<!-- Header + Portfolio Buttons -->
+<header class="home-header">
+  <div class="intro">
+    <h1>Photography</h1>
+    <p>Moments captured through my lens over the years.</p>
+    <div class="menu">
+      <a href="photography.htm">Photography</a>
+      <a href="compsci.htm">Computer Science</a>
+      <a href="busiad.htm">Business Administration</a>
+      <a href="design.htm">Design</a>
+      <a href="writing.htm">Written Works</a>
+    </div>
+  </div>
+</header>
+
+<!-- Portfolio Grid -->
+<div class="portfolio-grid">
+  <div class="project">
+    <a href="https://mackenzie14wisner.wixsite.com/digitallymack" target="_blank">
+      <img src="images/mountain.JPG" alt="Travel Photography">
+      <div class="project-info">
+        <h3>Travel Photography</h3>
+        <p>Nature Photography</p><br>
+<p>This website showcases my travel photography, highlighting landscapes, cultures, and moments captured from my journeys around the world.</p><br>
+      </div>
+    </a>
+  </div>
+</div>
+
+
+</body>
+</html>

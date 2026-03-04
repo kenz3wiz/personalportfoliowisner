@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>About Me | Mackenzie Wisner</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+/* --- Global --- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background-color: #f9f9f8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f8;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #2e2e2e;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links li a {
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c3cde6;
+}
+
+/* --- About Section --- */
+.about-container {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  max-width: 1100px;
+  margin: 3rem auto;
+  padding: 0 2rem;
+}
+
+.about-container img {
+  width: auto;
+  height: 100%;
+  max-width: 400px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  object-fit: cover;
+}
+
+.about-container div {
+  flex: 1;
+}
+
+.about-container h2 {
+  font-size: 1.8rem;
+  color: #2e2e2e;
+  margin-bottom: 1rem;
+}
+
+.about-container p {
+  margin-bottom: 1.5rem;
+  font-weight: 300;
+  color: #333;
+}
+
+/* --- Quote Section --- */
+.home-quote {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 3rem 2rem;
+  margin: 0 auto;
+}
+
+.home-quote .quote p:first-child {
+  font-style: italic;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.home-quote .quote p:last-child {
+  font-weight: 500;
+  font-size: 1.2rem;
+  color: #555;
+}
+
+/* --- Photo Grid --- */
+.photo-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  padding: 60px 2rem;
+  max-width: 1000px;
+  margin: 0 auto 4rem;
+}
+
+.photo-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.photo-grid img:hover {
+  transform: scale(1.03);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 700px) {
+  .home-header { height: 30vh; }
+  .intro h1 { font-size: 1.8rem; }
+  .about-container { flex-direction: column; align-items: center; }
+}
+</style>
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+  <div class="nav-logo">Mackenzie Wisner</div>
+  <ul class="nav-links">
+    <li><a href="FinalHome2.htm">Home</a></li>
+    <li><a href="OSBar.htm">Portfolio</a>
+    <li><a href="contactme.htm">Contact</a></li>
+    <li><a href="resume.htm">Resume</a></li>
+    <li><a href="aboutme.htm" class="active">About Me</a></li>
+  </ul>
+</nav>
+
+
+<!-- About Content -->
+<section class="about-container">
+  <img src="images/me12.JPG" alt="Mackenzie Wisner">
+  <div>
+    <h2>Hey, I’m Mackenzie 👋</h2>
+    <p>I’m a former collegiate athlete who spent four incredible years competing and learning what it means to lead, stay disciplined, and perform under pressure. Those experiences shaped how I approach everything — from data analysis to design thinking.</p>
+    <p>I’m currently working toward a joint Master’s in Business Administration and Data Science, combining strategy with technology to build systems that not only work but make sense. My undergrad in Computer Science and Business set the foundation — now I’m expanding it to better connect human decision-making with the data that drives it.</p>
+    <p>When I’m not working, you’ll find me exploring new cities, capturing moments through photography, or enjoying time outdoors — running, hiking, or just being in motion. I’m a big believer that creativity doesn’t only happen behind a screen; it’s sparked by living life fully.</p>
+    <p>My core values — freedom, education, and mobility — guide me both personally and professionally. I love building things that empower people to learn, move, and grow — whether that’s a web app, a data visualization, or simply a better routine.</p>
+    <p>This site is my creative space — a look at what I’ve built, where I’ve been, and what I’m striving toward. Thanks for taking the time to stop by.</p>
+  </div>
+</section>
+
+<!-- Quote -->
+<section class="home-quote">
+  <div class="quote">
+    <p>"Organize your life around your dreams and watch them come true."</p>
+    <p>- Unknown</p>
+  </div>
+</section>
+
+<!-- Photo Grid -->
+<section class="photo-grid">
+  <img src="images/soccer1.JPG" alt="Me1">
+  <img src="images/me8.jpeg" alt="Me2">
+  <img src="images/soccer4.JPG" alt="soccer">
+  <img src="images/me2.jpeg" alt="Me3">
+  <img src="images/soccer3.JPG" alt="soccer">
+  <img src="images/me5.jpeg" alt="Me5">
+  <img src="images/me4.jpeg" alt="Me4">
+  <img src="images/me6.jpeg" alt="Me6">
+  <img src="images/soccer2.jpeg" alt="soccer"> 
+</section>
+
+</body>
+</html>

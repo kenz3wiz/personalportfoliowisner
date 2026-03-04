@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Computer Science | Mackenzie Wisner</title>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+/* --- Global --- */
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  color: #222;
+  background-color: #f9f9f8;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* --- Navbar --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #f9f9f8;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+.nav-logo {
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: #2e2e2e;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 2rem;
+  margin: 0;
+}
+
+.nav-links li {
+  position: relative;
+}
+
+.nav-links li a {
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active {
+  color: #c3cde6;
+}
+
+/* --- Header + Portfolio Buttons --- */
+.home-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 40vh;
+  text-align: center;
+  padding: 2rem;
+  background: linear-gradient(rgba(255,255,255,0.8), rgba(255,255,255,0.8));
+}
+
+.intro h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+.intro p {
+  font-weight: 300;
+  font-size: 1.2rem;
+  max-width: 650px;
+  margin: 0 auto 1.5rem;
+}
+
+.menu {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.menu a {
+  text-decoration: none;
+  color: #fff;
+  background-color: #c3cde6;
+  padding: 0.8rem 1.5rem;
+  border-radius: 30px;
+  transition: 0.3s ease;
+}
+
+.menu a:hover {
+  background-color: #f9f9f8;
+  transform: scale(1.05);
+}
+
+/* Portfolio Grid */
+.portfolio-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  padding: 2rem;
+}
+
+.project {
+  background-color: #f9f9f8;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  overflow: hidden;
+  text-align: center;
+  border: 2px solid black;
+}
+
+.project img {
+  width: 100%;
+  display: block;
+}
+
+.project-info {
+  padding: 1rem;
+}
+
+.project-info h3 {
+  margin: 0.5rem 0;
+}
+
+.project-info p {
+  margin: 0;
+  font-weight: 300;
+  font-size: 0.9rem;
+  color: #555;
+}
+
+/* --- Mobile Responsive --- */
+@media (max-width: 700px) {
+  .menu {
+    flex-direction: column;
+    gap: 1rem;
+  }
+}
+</style>
+</head>
+<body>
+
+<!-- Top Navbar with Dropdown -->
+<nav class="navbar">
+  <div class="nav-logo">Mackenzie Wisner</div>
+  <ul class="nav-links">
+    <li><a href="FinalHome2.htm">Home</a></li>
+    <li><a href="OSBar.htm">Portfolio</a>
+    <li><a href="contactme.htm">Contact</a></li>
+    <li><a href="resume.htm">Resume</a></li>
+    <li><a href="aboutme.htm">About Me</a></li>
+  </ul>
+</nav>
+
+<!-- Page Header + Portfolio Buttons -->
+<header class="home-header">
+  <div class="intro">
+    <h1>Computer Science</h1>
+    <p>Projects showcasing programming, AI, and data visualization.</p>
+    <div class="menu">
+      <a href="photography.htm">Photography</a>
+      <a href="compsci.htm">Computer Science</a>
+      <a href="busiad.htm">Business Administration</a>
+      <a href="design.htm">Design</a>
+      <a href="writing.htm">Written Works</a>
+    </div>
+  </div>
+</header>
+
+<!-- Portfolio Grid -->
+<div class="portfolio-grid">
+  <div class="project">
+    <img src="https://cdn-icons-png.freepik.com/512/14114/14114769.png" alt="SALogo">
+    <div class="project-info">
+      <h3>UNIX</h3>
+      <p>System Health Report</p><br>
+      <div class="menu">
+        <a href="projects/sysadmin/System Administration Scripting Project.pdf">Reference Presentation</a>
+        <a href="projects/sysadmin/SystemAdminFinal_Wisner.pdf">Reference Documentation</a>
+      </div><br>
+      <p>The link above showcases work I did while in my System Administration class. I created a health check system for the university's server.</p>
+    </div>
+  </div>
+
+  <div class="project">
+<img src="https://cdn.prod.website-files.com/630ca238d7b194730630c5ee/66703e5d4f82cf35b254d456_Blog2%20(8).webp" alt="GCLogo">
+<div class="project-info">
+    <h3>Titanic Predictions</h3>
+    <p>Excel and Google Colab</p><br>
+    <div class="menu">
+      <a href="projects/Titanic/TitanicDatabase(Sheet1).csv" target="_blank">Full Dataset</a>
+      <a href="https://github.com/kenz3wiz/MachineLearning/blob/main/Titanic-2.ipynb" target="_blank">Full Code</a>
+      <a href="projects/Titanic/480 Final Mack.pdf">Reference Documentation</a>
+<p>Using Google Colab, I developed predictive models analyzing Titanic passenger data to forecast survival probabilities, applying data cleaning, feature engineering, and machine learning techniques to generate accurate and insightful predictions.</p>
+    </div><br>
+  </div>
+</div>
+
+  <div class="project">
+    <img src="https://cdn-dynmedia-1.microsoft.com/is/image/microsoftcorp/369990-features-img-5-1-1?resMode=sharp2&op_usm=1.5,0.65,15,0&wid=2000&hei=1115&qlt=100&fit=constrain" alt="Vennme Layout on Figma"></a>
+    <div class="project-info">
+      <h3>Vennme</h3>
+      <p>PowerApps, PowerAutomate, Figma</p><br>
+      <div class="menu">
+        <a href="projects/Vennme/Vennmeapp.jpeg">App Layout Design on Figma</a>
+        <a href="projects/Vennme/Vennme-2.pdf">Vennme Presentation</a>
+        <a href="projects/Vennme/Application Design Document Mack.pdf">Vennme PowerApp Documentation</a>
+<p>I designed and developed Vennme, a tag-based social app connecting people with shared interests, implementing intuitive user interactions, personalized tagging, and a clean interface to foster meaningful connections.</p>
+      </div><br>
+    </div>
+  </div>
+</div>
+
+
+</body>
+</html>
